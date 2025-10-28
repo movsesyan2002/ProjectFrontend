@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/bin/Debug/net8.0/wwwroot/_framework/blazor.webassembly.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/obj/Debug/net8.0/compressed/1mxrb7xal1.gz",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/obj/Debug/net8.0/scopedcss/bundle/TaskManagerFronSystem.styles.css",
+      "PackagePath": "staticwebassets/TaskManagerFronSystem.styles.css"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/css/app.css",
+      "PackagePath": "staticwebassets/css/app.css"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/css/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/css/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/icon-192.png",
+      "PackagePath": "staticwebassets/icon-192.png"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/davit/Desktop/Backend/TaskManagerFronSystem/TaskManagerFronSystem/wwwroot/sample-data/weather.json",
+      "PackagePath": "staticwebassets/sample-data/weather.json"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.TaskManagerFronSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.TaskManagerFronSystem.props",
+      "PackagePath": "build\\TaskManagerFronSystem.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.TaskManagerFronSystem.props",
+      "PackagePath": "buildMultiTargeting\\TaskManagerFronSystem.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.TaskManagerFronSystem.props",
+      "PackagePath": "buildTransitive\\TaskManagerFronSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
